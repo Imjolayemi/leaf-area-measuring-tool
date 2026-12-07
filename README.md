@@ -2,7 +2,6 @@
 
 A classical computer vision tool built in Python and OpenCV to estimate the **2D projected surface area** ($\text{cm}^2$ and $\text{mm}^2$) of a leaf from a top-down RGB photograph using a flat calibration reference object of known physical dimensions.
 
-> **Challenge Context:** Week 3 of an applied agricultural engineering series following Week 1 (*Crop Row Navigator*) and Week 2 (*Smart Irrigation Switch*).
 
 ![Leaf Area Segmentation and Calibration Summary](outputs/final_summary_visual.png)
 
@@ -87,7 +86,7 @@ leaf-area-measuring-tool/
 ### Setup & Run (Windows PowerShell)
 1. **Clone the repository and enter the project folder:**
    ```powershell
-   git clone [https://github.com/](https://github.com/)<your-username>/leaf-area-measuring-tool.git
+   git clone [https://github.com/](https://github.com/)imjolayemi/leaf-area-measuring-tool.git
    cd leaf-area-measuring-tool
    ```
 2. **Create and activate an isolated virtual environment:**
